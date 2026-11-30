@@ -1,0 +1,11 @@
+# Card order for tools/cards.py
+hermes
+athena
+orpheus
+hephaestus
+cassandra
+icarus
+atropos
+ariadne
+chorus
+odysseus

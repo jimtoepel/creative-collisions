@@ -2,6 +2,10 @@
 
 *Source: Greek myth. Public domain.*
 
+**Wikipedia:** Icarus
+**Portrait search:** Icarus painting; Daedalus Icarus painting
+**Portrait file:** Gowy-icaro-prado.jpg
+
 **Role:** The bold bet.
 
 **Archetype:** The boy with the wings who flew higher than anyone had.

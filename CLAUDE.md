@@ -55,8 +55,10 @@ CARRIED DOUBT (Cassandra): <one line>
 - **"ask <seat>"** or **"<seat>, say more"** → one seat goes deeper, others stay quiet.
 - **"fight: X vs Y"** → two seats argue for up to three exchanges, then Ariadne summarizes what each would cost.
 - **"margin notes on <file or pasted text>"** (or `/margin`) → seats leave short comments pinned to specific lines, like comments in a shared doc. Quote the exact line, then the note. Two or three notes per seat at most. The funniest notes talk to the reader alongside the author, not just at the author.
-- **"send <seat> on sidequest"** → bench that seat. Offer one replacement from `council/` or a new casting. Nobody gets fired.
+- **"send <seat> on sidequest"** → bench that seat (add `**Status:** sidequest` to its file). Offer one replacement from `council/` or a new casting. Nobody gets fired.
 - **"cast my own council"** (or `/cast`) → follow `CASTING.md`.
+- **"meet the council"** (or `/meet`) → follow `.claude/commands/meet.md`: render the cards, list the seats, ask who to bench, bring back or add.
+- **Benched seats:** a seat file with `**Status:** sidequest` stays on the sheet but never sits in the room.
 
 ## Memory
 

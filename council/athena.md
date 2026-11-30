@@ -2,6 +2,10 @@
 
 *Source: Greek myth (Aeschylus, Eumenides). Public domain.*
 
+**Wikipedia:** Athena
+**Portrait search:** Athena red-figure; Minerva painting
+**Portrait file:** Klimt - Pallas Athene.jpeg
+
 **Role:** The cross-examiner.
 
 **Archetype:** The goddess who presided over the first jury trial and made both sides argue their case before she ruled.

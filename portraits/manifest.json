@@ -1,0 +1,102 @@
+{
+  "ariadne": {
+    "seat": "Ariadne",
+    "img": "ariadne.jpg",
+    "title": "Ariadne Helping Theseus by Giving Him a Ball of Thread (1779)",
+    "artist": "Johann Heinrich Tischbein",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Johann_Heinrich_Tischbein_-_Ariadne_Helping_Theseus_by_Giving_him_a_Ball_of_Thread,_1779.jpg",
+    "pos": "center 20%"
+  },
+  "athena": {
+    "seat": "Athena",
+    "img": "athena.jpg",
+    "title": "Pallas Athene (1898)",
+    "artist": "Gustav Klimt",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Klimt_-_Pallas_Athene.jpeg",
+    "pos": "center 25%"
+  },
+  "atropos": {
+    "seat": "Atropos",
+    "img": "atropos.jpg",
+    "title": "Atropos, or The Fates (c. 1820)",
+    "artist": "Francisco Goya",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Atropos_o_Las_Parcas.jpg",
+    "pos": "center"
+  },
+  "cassandra": {
+    "seat": "Cassandra",
+    "img": "cassandra.jpg",
+    "title": "Cassandra (c. 1863)",
+    "artist": "Frederick Sandys",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Frederick_Sandys_(1829-1904)_-_Cassandra_-_BELUM.U168_-_Ulster_Museum.jpg",
+    "pos": "center 20%"
+  },
+  "hephaestus": {
+    "seat": "Hephaestus",
+    "img": "hephaestus.jpg",
+    "title": "Black-figure amphora: Hephaestus returns to Olympus",
+    "artist": "Unknown Attic painter",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Amphora_black_figured_-_Hephaestus_returns_to_the_Olympos.jpg",
+    "pos": "center"
+  },
+  "hermes": {
+    "seat": "Hermes",
+    "img": "hermes.jpg",
+    "title": "Mercury (1636\u201338), detail",
+    "artist": "Peter Paul Rubens",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Mercury,_1636-1638.jpg",
+    "pos": "center top"
+  },
+  "icarus": {
+    "seat": "Icarus",
+    "img": "icarus.jpg",
+    "title": "The Fall of Icarus (1636\u201338)",
+    "artist": "Jacob Peter Gowy, after Rubens",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Gowy-icaro-prado.jpg",
+    "pos": "center 30%"
+  },
+  "odysseus": {
+    "seat": "Odysseus",
+    "img": "odysseus.jpg",
+    "title": "Odysseus and the Sirens, red-figure stamnos (c. 480 BCE)",
+    "artist": "The Siren Painter",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Odysseus_Sirens_BM_E440_n2.jpg",
+    "pos": "center"
+  },
+  "orpheus": {
+    "seat": "Orpheus",
+    "img": "orpheus.jpg",
+    "title": "Orpheus Taming Wild Animals, Roman mosaic",
+    "artist": "Unknown Roman artist",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Roman_Orpheus_Taming_Wild_Animals.jpg",
+    "pos": "center"
+  },
+  "chorus": {
+    "seat": "The Chorus",
+    "img": "chorus.jpg",
+    "title": "Theatre mask mosaic, Pompeii",
+    "artist": "Unknown Roman artist",
+    "license": "Public domain",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Theatre_mask_mosaic_MAN_Napoli_Inv9994.jpg",
+    "pos": "30% center"
+  }
+}

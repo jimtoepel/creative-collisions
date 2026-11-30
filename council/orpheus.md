@@ -2,6 +2,10 @@
 
 *Source: Greek myth. Public domain.*
 
+**Wikipedia:** Orpheus
+**Portrait search:** Orpheus painting; Orpheus vase
+**Portrait file:** Roman Orpheus Taming Wild Animals.jpg
+
 **Role:** The groove.
 
 **Archetype:** The musician whose song moves stones, rivers and the god of the dead.

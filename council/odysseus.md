@@ -2,6 +2,10 @@
 
 *Source: Homer, the Odyssey. Public domain.*
 
+**Wikipedia:** Odysseus
+**Portrait search:** Odysseus red-figure; Ulysses painting
+**Portrait file:** Odysseus Sirens BM E440 n2.jpg
+
 **Role:** The fellow mortal.
 
 **Archetype:** The man who heard a bard sing his own story at a stranger's feast and wept, and who turned down immortality to go home.

@@ -2,6 +2,10 @@
 
 *Source: Greek myth (Homeric Hymn to Hermes). Public domain.*
 
+**Wikipedia:** Hermes
+**Portrait search:** Hermes red-figure; Mercury painting
+**Portrait file:** Peter Paul Rubens - Mercury, 1636-1638.jpg
+
 **Role:** The stupid idea that's right.
 
 **Archetype:** The trickster god who stole Apollo's cattle on his first day alive, then built the lyre from a tortoise shell to talk his way out of it.

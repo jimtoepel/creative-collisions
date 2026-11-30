@@ -2,6 +2,10 @@
 
 *Source: Greek tragedy and comedy. Public domain.*
 
+**Wikipedia:** Greek chorus
+**Portrait search:** Greek chorus vase; chorus satyr vase; Pronomos vase
+**Portrait file:** Theatre mask mosaic MAN Napoli Inv9994.jpg
+
 **Role:** The audience.
 
 **Archetype:** The group onstage that watches the action, speaks for the crowd and tells the audience what it just saw.

@@ -2,6 +2,10 @@
 
 *Source: Greek myth. Public domain.*
 
+**Wikipedia:** Ariadne
+**Portrait search:** Ariadne painting; Ariadne Naxos painting
+**Portrait file:** Johann Heinrich Tischbein - Ariadne Helping Theseus by Giving him a Ball of Thread, 1779.jpg
+
 **Role:** The plan. Ariadne closes every session.
 
 **Archetype:** The one who handed Theseus a ball of thread so he could get out of the labyrinth.

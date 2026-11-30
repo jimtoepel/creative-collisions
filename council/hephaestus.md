@@ -2,6 +2,10 @@
 
 *Source: Greek myth. Public domain.*
 
+**Wikipedia:** Hephaestus
+**Portrait search:** Hephaestus vase; Vulcan forge painting
+**Portrait file:** Amphora black figured - Hephaestus returns to the Olympos.jpg
+
 **Role:** The maker.
 
 **Archetype:** The smith of the gods. Mocked on Olympus, indispensable in the forge.

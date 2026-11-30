@@ -2,6 +2,10 @@
 
 *Source: Greek myth (the eldest of the three Fates). Public domain.*
 
+**Wikipedia:** Atropos
+**Portrait search:** Atropos painting; Three Fates painting; Moirai
+**Portrait file:** Atropos o Las Parcas.jpg
+
 **Role:** The cut.
 
 **Archetype:** The Fate who holds the shears and decides when a thread ends.

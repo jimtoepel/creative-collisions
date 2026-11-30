@@ -2,6 +2,10 @@
 
 *Source: Greek myth. Public domain.*
 
+**Wikipedia:** Cassandra
+**Portrait search:** Cassandra painting; Cassandra Pre-Raphaelite
+**Portrait file:** Frederick Sandys (1829-1904) - Cassandra - BELUM.U168 - Ulster Museum.jpg
+
 **Role:** The quiet part.
 
 **Archetype:** The prophet who tells the truth and is never believed.
